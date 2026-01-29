@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Data directories (large files)
+data/
+runs/
+
+# Model weights (if too large, but yolo11n.pt is 5MB, ok)
+# yolo11n.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.data
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

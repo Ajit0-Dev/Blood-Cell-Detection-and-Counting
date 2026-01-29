@@ -6,11 +6,12 @@ import os
 import matplotlib.pyplot as plt
 from datetime import datetime
 
-from reportlab.lib.styles import (
+from reportlab.platypus import (
     SimpleDocTemplate, Paragraph, Spacer, Image as RLImage, Table
 )
 from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib.pagesizes import A4
+
 
 app = Flask(__name__)
 
